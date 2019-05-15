@@ -1,6 +1,9 @@
 # Database Map
 
-`rake erd` generates current map of database in pdf format.
+Run `rake erd` to generate database map in pdf format.
 
-This pdf resides in the [application](https://github.com/adamlingo/core_revival/blob/master/erd.pdf) 
+This [pdf](https://github.com/adamlingo/core_revival/blob/master/erd.pdf) 
 and can be updated from terminal using the above command.
+
+
+**Last updated 5/15/2019
