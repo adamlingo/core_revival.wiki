@@ -6,4 +6,4 @@ This [pdf](https://github.com/adamlingo/core_revival/blob/master/erd.pdf)
 and can be updated from terminal using the above command.
 
 
-**Last updated 5/15/2019
+**Last updated 8/6/2019
